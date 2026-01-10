@@ -78,7 +78,7 @@ See: `analysis/grammy_engagement_analysis.sql`
 )
 
 ### Mobile vs Desktop Traffic
-[![Mobile vs Desktop Traffic](05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png)](https://github.com/gniche03/data-analytics-portfolio/blob/main/05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png)
+[Mobile vs Desktop Traffic](05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png)](https://github.com/gniche03/data-analytics-portfolio/blob/main/05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png)
 
 📈 Key Insights & Recommendations
 
