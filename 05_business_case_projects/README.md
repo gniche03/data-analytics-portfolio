@@ -34,7 +34,8 @@ Each project demonstrates practical application of:
 Gbolahan Labelu
 
 Data Analyst  
-🔗 www.linkedin.com/in/gbolahan-labelu-056799115 | GitHub Portfolio
+🔗 www.linkedin.com/in/gbolahan-labelu-056799115 | 05_business_case_projects/grammy_audience_analysis
+
 
 
 
