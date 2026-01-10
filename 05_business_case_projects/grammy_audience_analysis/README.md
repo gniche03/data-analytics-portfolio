@@ -18,9 +18,8 @@ Provide actionable insights to inform digital strategy and optimization efforts
 
 🗂️ Data Sources
 
-Excel Dataset (.xlsx)
-
-Web engagement metrics (sessions, page views, engagement rates)
+Excel Dataset:`datasets/Grammys-Project-Analyzing-Website-Performance.xlsx`
+Contains aggregated web engagement metrics including sessions, page views, bounce rate, session duration, and conversion indicators.
 
 User interaction and traffic indicators
 
@@ -63,6 +62,21 @@ Analyzed audience behavior across different content segments
 Identified high-performing content areas and potential improvement opportunities
 
 Translated analytical findings into clear, business-ready insights
+
+🧮 SQL Analysis
+SQL was used to validate engagement metrics, compare site performance, analyze device traffic distribution, and evaluate A/B test outcomes.  
+See: `analysis/grammy_engagement_analysis.sql`
+
+## 📊 Visual Highlights
+
+### Engagement Overview
+![Engagement Overview](visuals/excel_dashboard_screenshots/engagement_overview.png)
+
+### Bounce Rate Comparison
+![Bounce Rate Comparison](visuals/excel_dashboard_screenshots/bounce_rate_comparison.png)
+
+### Mobile vs Desktop Traffic
+![Mobile vs Desktop Traffic](visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png)
 
 📈 Key Insights & Recommendations
 
