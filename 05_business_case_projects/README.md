@@ -32,5 +32,7 @@ Each project demonstrates practical application of:
 
 ## 👤 Author
 Gbolahan Labelu
+
 Data Analyst  
 🔗 www.linkedin.com/in/gbolahan-labelu-056799115 | GitHub Portfolio
+
