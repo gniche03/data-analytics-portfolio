@@ -73,10 +73,10 @@ See: `analysis/grammy_engagement_analysis.sql`
 ![Engagement Overview]()
 
 ### Bounce Rate Comparison
-![Bounce Rate Comparison](https://github.com/gniche03/data-analytics-portfolio/blob/main/05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/bounce_rate_comparison.png)
+![Bounce Rate Comparison]()
 
 ### Mobile vs Desktop Traffic
-![Mobile vs Desktop Traffic]()
+![Mobile vs Desktop Traffic](05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png)
 
 📈 Key Insights & Recommendations
 
