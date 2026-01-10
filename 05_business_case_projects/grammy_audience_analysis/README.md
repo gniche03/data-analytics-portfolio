@@ -70,13 +70,13 @@ See: `analysis/grammy_engagement_analysis.sql`
 ## 📊 Visual Highlights
 
 ### Engagement Overview
-![Engagement Overview]([visuals/excel_dashboard_screenshots/engagement_overview.png]https://github.com/gniche03/data-analytics-portfolio/blob/main/05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/engagement_overview.png)
+![Engagement Overview](https://github.com/gniche03/data-analytics-portfolio/blob/main/05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/engagement_overview.png)
 
 ### Bounce Rate Comparison
 ![Bounce Rate Comparison](https://github.com/gniche03/data-analytics-portfolio/blob/main/05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/bounce_rate_comparison.png)
 
 ### Mobile vs Desktop Traffic
-![Mobile vs Desktop Traffic]([visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png](https://github.com/gniche03/data-analytics-portfolio/blob/main/05_business_case_projects/grammy_audience_analysis/visuals/excel_dashboard_screenshots/mobile_vs_desktop_traffic.png)
+![Mobile vs Desktop Traffic]()
 
 📈 Key Insights & Recommendations
 
